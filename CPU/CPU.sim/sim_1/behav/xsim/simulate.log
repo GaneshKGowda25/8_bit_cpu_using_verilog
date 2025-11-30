@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+time=16000 | PC=1 | OP_CODE=0001 | A_reg=11 | B_reg=10 | ALU_OUT=1
+time=26000 | PC=2 | OP_CODE=0010 | A_reg=11 | B_reg=10 | ALU_OUT=110
+time=36000 | PC=3 | OP_CODE=0011 | A_reg=11 | B_reg=10 | ALU_OUT=1
+time=46000 | PC=4 | OP_CODE=0100 | A_reg=11 | B_reg=10 | ALU_OUT=1
+time=56000 | PC=5 | OP_CODE=0101 | A_reg=11 | B_reg=10 | ALU_OUT=22
+time=66000 | PC=6 | OP_CODE=0110 | A_reg=11 | B_reg=10 | ALU_OUT=5
+time=76000 | PC=7 | OP_CODE=0111 | A_reg=11 | B_reg=10 | ALU_OUT=11
+time=86000 | PC=0 | OP_CODE=0000 | A_reg=11 | B_reg=10 | ALU_OUT=21
+time=96000 | PC=1 | OP_CODE=0001 | A_reg=11 | B_reg=10 | ALU_OUT=1
+time=106000 | PC=2 | OP_CODE=0010 | A_reg=11 | B_reg=10 | ALU_OUT=110
+$finish called at time : 106 ns : File "C:/Users/ganes/Vivado projects/CPU/CPU.srcs/sim_1/new/cpu_tb.v" Line 40
